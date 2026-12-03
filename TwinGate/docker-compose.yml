@@ -1,6 +1,6 @@
 services:
   twingate-connector:
-    image: twingate/connector@sha256:f02bcac59a7cd1617fcfb63a462b1ac6bcea81c55a54b295ba79373945c7e83a
+    image: twingate/connector@sha256:d933874c28b0c164a28fb4a3d036920ee11851fa6b876575f27e9da3e173e358
     environment:
       - TWINGATE_NETWORK=$TWINGATE_NETWORK
       - TWINGATE_ACCESS_TOKEN=$TWINGATE_ACCESS_TOKEN
