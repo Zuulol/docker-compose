@@ -1,7 +1,7 @@
 ---
 services:
   adguardhome:
-    image: adguard/adguardhome@sha256:f00a586f0d1caa74f149340bfb225014960310488ffa838406b89256900a96c2
+    image: adguard/adguardhome@sha256:bf07bd1fcdc47c4b5878897442d77ff8ed103de9cbe65c6b1d868829bf86d152
     container_name: adguardhome
     ports:
       - 53:53/tcp
