@@ -1,7 +1,7 @@
 ---
 services:
   bazarr:
-    image: ghcr.io/linuxserver/bazarr@sha256:80949d78aac6b9b1fb7a242b480e74b0370a80be966fc14bdd2133ecd93098fa
+    image: ghcr.io/linuxserver/bazarr@sha256:8407a4208d7588b6dea994dec1e51268cf749c88d2931239d720fe01f0c44966
     ports:
       - "6767:6767"
     volumes:
